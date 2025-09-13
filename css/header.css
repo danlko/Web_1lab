@@ -1,0 +1,54 @@
+.header {
+    display: flex;
+    align-items: center;
+    max-width: 926px;
+}
+
+.header__nav ul {
+    display: flex;
+    margin-right: 60px;
+}
+
+.header__nav-items {
+    margin-right: 60px;
+    font-size: 14px;
+    color: #505F98;
+    font-weight: 400;
+}
+
+.header__title {
+    font-size: 26px;
+    font-weight: 900;
+    color: #37447E;
+    margin-right: 496px;
+}
+
+.header__button {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    text-align: center;
+    width: 104px;
+    height: 26px;
+    border-radius: 2px;
+    border: none;
+    cursor: pointer;
+
+}
+
+.header__buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.header__learn {
+    background-color: #111B47;
+    color: #FFF;
+}
+
+.header__buy-now {
+    background-color: #FFD166;
+    color: #111B47;
+}
+
+

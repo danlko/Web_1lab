@@ -1,0 +1,53 @@
+.main{
+    background-image: url(/1lab/images/undrawmobile.svg);
+    background-repeat: no-repeat;
+    background: url(/1lab/images/undrawmobile.svg) no-repeat right 165px top 150px;
+    overflow: hidden;
+}
+
+.main__inner {
+    padding-top: 160px;
+    width: 540px;
+    padding-bottom: 160px;
+}
+
+.main__title {
+    font-size: 36px;
+    line-height: 48px;
+}
+
+.main__paragraph {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: #6F7CB2;
+    margin-bottom: 16px;
+}
+
+.main__features {
+    display: flex;
+    gap: 30px; 
+}
+
+.main__feature {
+    margin-top: 64px;
+}
+
+.main__icon {
+    display: block;
+    margin-bottom: 14px;
+}
+
+.main__mini-title {
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.main__mini-paragraph {
+    margin-top: 6px;
+    font-weight: 400;
+    font-size: 12px;
+    color: #5D6970;
+    width: 255px;
+}
